@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+The Egnyte Bearer Update bot had an exception and could not complete the process.  Please find details on exception below:
+
+<br><br>
+<b>Exception:</b> EXCMESSAGE
+<br><br>
+
+<span style="color: red;">Note:</span> This is an automated message.  Please do not reply.
+</html>

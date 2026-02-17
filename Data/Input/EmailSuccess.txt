@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+The Egnyte Bearer Update bot has completed running and the asset was updated successfully
+<br><br>
+
+
+<span style="color: red;">Note:</span> This is an automated message.  Please do not reply.
+</html>
